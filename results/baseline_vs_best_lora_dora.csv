@@ -1,0 +1,6 @@
+﻿run_name,adapter,best_by,ending_compliance_rate_compliance,distinct_2_mean_compliance,repetition_4gram_rate_mean_compliance,token_repetition_rate_mean_compliance,average_output_length_compliance,distinct_2_mean_repetition,repetition_4gram_rate_mean_repetition,token_repetition_rate_mean_repetition,average_output_length_repetition
+baseline,baseline,baseline,0.01,0.9131938238479381,0.005185612263420475,0.40785020053681414,120.33,0.8355555260882442,0.01933555321794679,0.4983501332501031,135.38
+lora_lr0.001_r8_a16_d0.05_e10,lora,compliance,0.9033,0.9472,0.001,0.3524,73.1033,0.9174,0.003,0.4096,91.0333
+dora_lr0.001_r4_a8_d0.05_e10,dora,compliance,0.9267,0.9273,0.0042,0.3216,60.2467,0.9041,0.0069,0.3809,80.06
+lora_lr0.0003_r16_a8_d0.05_e10,lora,repetition,0.78,0.9361,0.0015,0.3696,76.82,0.9212,0.0016,0.4115,97.89
+dora_lr0.0003_r16_a8_d0.05_e10,dora,repetition,0.74,0.9465,0.0014,0.3561,76.42,0.921,0.0014,0.413,99.73
