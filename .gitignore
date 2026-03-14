@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Data / results (keep structure, ignore large artifacts)
+results/
+data/*.pt
+data/*.pth
+data/*.pkl
+*.pth
+*.pt
+*.pkl
+
+# Temporary / downloads
+tmp/
+downloads/
+
+# Jupyter
+.ipynb_checkpoints/
